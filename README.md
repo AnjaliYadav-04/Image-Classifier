@@ -3,7 +3,7 @@
 A simple **AI-powered Image Classification Web App** built with **Streamlit** and **TensorFlow**.  
 This app classifies images into one of the **10 CIFAR-10 categories** using a pre-trained deep learning model.  
 
-👉 [Live Demo on Streamlit Cloud](https://himanshu-model-image-classifier.streamlit.app/)  
+👉 [Live Demo on Streamlit Cloud](https://anjali-model-image-classifier.streamlit.app/)  
 
 ---
 
@@ -31,7 +31,7 @@ Image-Classifier/
 
 ### 1️⃣ Clone the Repository  
 ```bash
-git clone https://github.com/himanshu2285/Image-Classifier.git
+git clone https://github.com/AnjaliYadav-04/Image-Classifier.git
 cd Image-Classifier
 
 ### 2️⃣ Create Virtual Environment (Optional but Recommended)
@@ -94,6 +94,4 @@ This project is licensed under the MIT License.
 
 👨‍💻 Author
 
-Himanshu Mishra
-🔗 GitHub
- | LinkedIn
+Anjali Yadav
